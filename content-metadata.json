@@ -1,0 +1,17 @@
+{
+  "api_version": "1.0",
+  "publisher": {
+    "name": "Your Website Name",
+    "id": "pub-12345",
+    "contact": "contact@your-website.com"
+  },
+  "authentication": {
+    "method": "api_key",
+    "registration_url": "https://your-website.com/api/register"
+  },
+  "content": {
+    "categories": ["technology", "programming", "web development"],
+    "formats": ["html", "json"],
+    "query_endpoint": "/query"
+  }
+}

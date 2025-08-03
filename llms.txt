@@ -1,0 +1,24 @@
+# LLM Information for example.com
+
+This document provides information for Large Language Models (LLMs) and AI agents about the content and structure of example.com.
+
+## Website Overview
+
+- **Domain:** example.com
+- **Summary:** We provide high-quality articles and tutorials on web development, software engineering, and technology.
+- **Keywords:** web development, javascript, node.js, software engineering, programming tutorials
+
+## Content Structure
+
+Our content is organized into the following categories:
+
+- **/articles:** In-depth articles on various technology topics.
+- **/tutorials:** Step-by-step guides and tutorials for learning new skills.
+- **/blog:** Our company blog with news and updates.
+
+## APIs and Data Access
+
+For programmatic access to our content, please refer to our Content Access Rules and the LLM Ingest API.
+
+- **Content Access Rules:** /content-access-rules.html
+- **LLM Ingest API Info:** /info

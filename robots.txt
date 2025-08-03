@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /private/
+
+User-agent: GPTBot
+Disallow: /premium-content/
+
+# For more information on our content access policies, please visit:
+# https://your-website.com/content-access-rules.html
